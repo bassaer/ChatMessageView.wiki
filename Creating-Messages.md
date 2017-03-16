@@ -58,7 +58,7 @@ messageView.setMessage(message2);
 
 ```
 chatView.send(message1); // Will be shown right side
-chatView.receive(message2); Will be shown left side
+chatView.receive(message2); // Will be shown left side
 ```
 
 - Send picture
