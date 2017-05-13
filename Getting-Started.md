@@ -7,7 +7,7 @@ Add this to your app ```build.gradle```
 
 ```
 dependencies {
-    compile 'com.github.bassaer:chatmessageview:1.2.4'
+    compile 'com.github.bassaer:chatmessageview:x.x.x'
 }
 ```
 
