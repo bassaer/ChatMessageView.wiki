@@ -4,7 +4,7 @@ How to remove message from MessageView/ChatView.
 From ```MessageView```
 ```
 MessageView mMessageView;
-messageView.remove(message);
+mMessageView.remove(message);
 ```
 From ```ChatView```
 ```
@@ -21,7 +21,7 @@ From ```MessageView```
 
 ```
 MessageView mMessageView;
-messageView.removeAll();
+mMessageView.removeAll();
 ```
 
 From ```ChatView```
