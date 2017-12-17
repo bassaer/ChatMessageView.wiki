@@ -3,12 +3,10 @@ How to remove message from MessageView/ChatView.
 ## Remove a single message
 From ```MessageView```
 ```
-MessageView mMessageView;
 mMessageView.remove(message);
 ```
 From ```ChatView```
 ```
-ChatView mChatView;
 mChatView.getMessageView().remove(message);
 ```
 #### example
@@ -20,13 +18,11 @@ mChatView.getMessageView().remove(message);
 From ```MessageView```
 
 ```
-MessageView mMessageView;
 mMessageView.removeAll();
 ```
 
 From ```ChatView```
 ```
-ChatView mChatView;
 mChatView.getMessageView().removeAll();
 ```
 
