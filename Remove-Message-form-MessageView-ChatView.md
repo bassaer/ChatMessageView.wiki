@@ -1,4 +1,4 @@
-How to remove message from view.
+How to remove message from MessageView/ChatView.
 
 ## Remove a single message
 From ```MessageView```
