@@ -9,6 +9,7 @@ username_font_size|font size of username above a bubble|
 time_label_font_size|font size of time label next to a bubble|
 message_max_width|width of a bubble|
 date_separator_font_size|font size of date label between bubbles|
+option_button_enable|enable option button next to EditText in ChatView| 
 
 ## Example
 [activity_messanger.xml](https://github.com/bassaer/ChatMessageView/blob/master/example/src/main/res/layout/activity_messenger.xml)
@@ -29,7 +30,8 @@ date_separator_font_size|font size of date label between bubbles|
         app:date_separator_font_size="16sp"
         app:time_label_font_size="16sp"
         app:username_font_size="16sp"
-        app:message_max_width="200dp"/>
+        app:message_max_width="200dp"
+        app:option_button_enable="true"/>
 
 </LinearLayout>
 ```
