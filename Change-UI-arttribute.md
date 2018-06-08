@@ -10,6 +10,7 @@ time_label_font_size|font size of time label next to a bubble|
 message_max_width|width of a bubble|
 date_separator_font_size|font size of date label between bubbles|
 option_button_enable|enable option button next to EditText in ChatView| 
+text_selectable|selectable text for copying|
 
 ## Example
 [activity_messanger.xml](https://github.com/bassaer/ChatMessageView/blob/master/example/src/main/res/layout/activity_messenger.xml)
@@ -31,7 +32,8 @@ option_button_enable|enable option button next to EditText in ChatView|
         app:time_label_font_size="16sp"
         app:username_font_size="16sp"
         app:message_max_width="200dp"
-        app:option_button_enable="true"/>
+        app:option_button_enable="true"
+        app:text_selectable="true"/>
 
 </LinearLayout>
 ```
